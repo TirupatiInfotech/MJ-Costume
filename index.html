@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJ Costume n Drapery | भाड्याने व विक्रीसाठी कॉस्च्यूम</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body class="bg-amber-50/40 text-gray-800">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap justify-between items-center gap-3">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-pink-600 to-orange-500 flex items-center justify-center text-white font-bold text-lg shadow">
+                    MJ
+                </div>
+                <div>
+                    <h1 class="text-lg font-bold text-gray-900 leading-tight">MJ Costume n Drapery</h1>
+                    <p class="text-xs text-gray-500" data-i18n="tagline">कात्रज - आंबेगाव बु., पुणे</p>
+                </div>
+            </div>
+
+            <!-- Language Switcher -->
+            <div class="flex items-center gap-1 bg-gray-100 p-1 rounded-lg">
+                <button onclick="setLanguage('mr')" id="btn-mr" class="px-3 py-1 rounded-md text-xs font-semibold bg-pink-600 text-white transition">मराठी</button>
+                <button onclick="setLanguage('hi')" id="btn-hi" class="px-3 py-1 rounded-md text-xs font-semibold text-gray-700 hover:bg-gray-200 transition">हिंदी</button>
+                <button onclick="setLanguage('en')" id="btn-en" class="px-3 py-1 rounded-md text-xs font-semibold text-gray-700 hover:bg-gray-200 transition">English</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-pink-700 via-rose-600 to-orange-500 text-white py-12 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-medium mb-4" data-i18n="heroBadge">
+                ⭐ ४.८ रेटिंग (३२५+ समाधानी ग्राहक) • महिला उद्योजिका
+            </span>
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 leading-snug" data-i18n="heroTitle">
+                लहान मुलांचे व मोठ्यांचे सर्व प्रकारचे कॉस्च्यूम भाड्याने व विक्रीसाठी उपलब्ध!
+            </h2>
+            <p class="text-pink-100 text-sm md:text-base mb-6 max-w-2xl mx-auto" data-i18n="heroDesc">
+                शाळेचे वार्षिक स्नेहसंमेलन, फॅन्सी ड्रेस स्पर्धा, पारंपरिक नृत्य, ऐतिहासिक नाटके आणि सणांसाठी आकर्षक कॉस्च्यूम व मॅचिंग दागिन्यांची मोठी व्हरायटी.
+            </p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="#catalog" class="bg-white text-pink-700 px-6 py-2.5 rounded-full font-semibold text-sm shadow hover:bg-gray-100 transition" data-i18n="viewCatalogBtn">
+                    कॅटलॉग पहा
+                </a>
+                <a href="https://wa.me/919881711371?text=नमस्कार%20MJ%20Costume%20n%20Drapery,%20मला%20कॉस्च्यूम%20भाड्याने%20हवा%20आहे." target="_blank" class="bg-green-500 text-white px-6 py-2.5 rounded-full font-semibold text-sm shadow hover:bg-green-600 transition flex items-center gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i> <span data-i18n="whatsappBtn">WhatsApp वर विचारा</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="max-w-6xl mx-auto px-4 py-10">
+        <h3 class="text-xl font-bold text-center mb-6 text-gray-800" data-i18n="howTitle">आमच्याकडून कॉस्च्यूम कसा मिळवाल?</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-pink-100 text-center">
+                <div class="w-12 h-12 bg-pink-100 text-pink-600 rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h4 class="font-semibold mb-1" data-i18n="step1Title">१. कॉस्च्यूम निवडा</h4>
+                <p class="text-xs text-gray-600" data-i18n="step1Desc">खालील कॅटलॉगमधून तुमचा आवडता कॉस्च्यूम आणि साईज पहा.</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-pink-100 text-center">
+                <div class="w-12 h-12 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h4 class="font-semibold mb-1" data-i18n="step2Title">२. WhatsApp वर बुक करा</h4>
+                <p class="text-xs text-gray-600" data-i18n="step2Desc">कार्यक्रमाची तारीख आणि मुलाचे वय पाठवून उपलब्धता तपासा.</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-pink-100 text-center">
+                <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h4 class="font-semibold mb-1" data-i18n="step3Title">३. दागिन्यांसह घेऊन जा</h4>
+                <p class="text-xs text-gray-600" data-i18n="step3Desc">आमच्या आंबेगाव बु. दुकानातून कॉस्च्यूम आणि मॅचिंग दागिने घेऊन जा.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="max-w-6xl mx-auto px-4 py-8">
+        <div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-4">
+            <h3 class="text-2xl font-bold text-gray-800" data-i18n="catalogTitle">आमची कॉस्च्यूम व्हरायटी</h3>
+            <!-- Category Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2">
+                <button onclick="filterItems('all')" id="cat-all" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-pink-600 text-white" data-i18n="catAll">सर्व</button>
+                <button onclick="filterItems('dance')" id="cat-dance" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catDance">नृत्य व पारंपरिक</button>
+                <button onclick="filterItems('fancy')" id="cat-fancy" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catFancy">फॅन्सी ड्रेस</button>
+                <button onclick="filterItems('historical')" id="cat-historical" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catHist">ऐतिहासिक व पौराणिक</button>
+                <button onclick="filterItems('jewellery')" id="cat-jewellery" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catJewel">दागिने व ॲक्सेसरीज</button>
+            </div>
+        </div>
+
+        <!-- Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Items will be injected by JS -->
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="bg-white border-t mt-12 py-10 px-4">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="contactTitle">संपर्क आणि पत्ता</h3>
+                <div class="space-y-3 text-sm text-gray-700">
+                    <p class="flex items-start gap-3">
+                        <i class="fas fa-map-marker-alt text-pink-600 mt-1 text-lg"></i>
+                        <span>Flat No. 103, A Wing, Renaissance Society, Katraj - Ambegaon BK Rd, Pune, Maharashtra 411046</span>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <i class="fas fa-phone-alt text-pink-600 text-lg"></i>
+                        <a href="tel:09881711371" class="font-semibold hover:text-pink-600">098817 11371</a>
+                    </p>
+                    <p class="flex items-center gap-3">
+                        <i class="fas fa-clock text-pink-600 text-lg"></i>
+                        <span data-i18n="timing">वेळ: दररोज रात्री ९:०० वाजेपर्यंत सुरू</span>
+                    </p>
+                </div>
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="tel:09881711371" class="bg-pink-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-pink-700 transition">
+                        <i class="fas fa-phone mr-2"></i><span data-i18n="callBtn">कॉल करा</span>
+                    </a>
+                    <a href="https://wa.me/919881711371" target="_blank" class="bg-green-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-green-700 transition">
+                        <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="bg-pink-50 p-6 rounded-2xl border border-pink-100">
+                <h4 class="font-bold text-pink-800 mb-2" data-i18n="noteTitle">महत्त्वाची सूचना (Know before you go)</h4>
+                <p class="text-sm text-gray-700 leading-relaxed" data-i18n="noteDesc">
+                    कॉस्च्यूम घेताना त्यासोबत मॅचिंग दागिने आणि ॲक्सेसरीज (मुकुट, हार, बाजूबंद, गजरा इ.) बद्दल नक्की विचारा. शाळेच्या ग्रुप ऑर्डरसाठी आगाऊ बुकिंग करणे आवश्यक आहे.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 text-center py-5 text-xs">
+        <p>© 2026 MJ Costume n Drapery, Pune. | Demo website crafted by Tirupati Infotech</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919881711371?text=नमस्कार,%20मला%20कॉस्च्यूमची%20माहिती%20हवी%20आहे." target="_blank" class="whatsapp-float bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl hover:bg-green-600 transition">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        let currentLang = 'mr';
+        let currentCategory = 'all';
+
+        const translations = {
+            mr: {
+                tagline: "कात्रज - आंबेगाव बु., पुणे",
+                heroBadge: "⭐ ४.८ रेटिंग (३२५+ समाधानी ग्राहक) • महिला उद्योजिका",
+                heroTitle: "लहान मुलांचे व मोठ्यांचे सर्व प्रकारचे कॉस्च्यूम भाड्याने व विक्रीसाठी उपलब्ध!",
+                heroDesc: "शाळेचे वार्षिक स्नेहसंमेलन, फॅन्सी ड्रेस स्पर्धा, पारंपरिक नृत्य, ऐतिहासिक नाटके आणि सणांसाठी आकर्षक कॉस्च्यूम व मॅचिंग दागिन्यांची मोठी व्हरायटी.",
+                viewCatalogBtn: "कॅटलॉग पहा",
+                whatsappBtn: "WhatsApp वर विचारा",
+                howTitle: "आमच्याकडून कॉस्च्यूम कसा मिळवाल?",
+                step1Title: "१. कॉस्च्यूम निवडा",
+                step1Desc: "खालील कॅटलॉगमधून तुमचा आवडता कॉस्च्यूम आणि साईज पहा.",
+                step2Title: "२. WhatsApp वर बुक करा",
+                step2Desc: "कार्यक्रमाची तारीख आणि मुलाचे वय पाठवून उपलब्धता तपासा.",
+                step3Title: "३. दागिन्यांसह घेऊन जा",
+                step3Desc: "आमच्या आंबेगाव बु. दुकानातून कॉस्च्यूम आणि मॅचिंग दागिने घेऊन जा.",
+                catalogTitle: "आमची कॉस्च्यूम व्हरायटी",
+                catAll: "सर्व",
+                catDance: "नृत्य व पारंपरिक",
+                catFancy: "फॅन्सी ड्रेस",
+                catHist: "ऐतिहासिक व पौराणिक",
+                catJewel: "दागिने व ॲक्सेसरीज",
+                inquireBtn: "भाडे व उपलब्धता विचारा",
+                contactTitle: "संपर्क आणि पत्ता",
+                timing: "वेळ: दररोज रात्री ९:०० वाजेपर्यंत सुरू",
+                callBtn: "कॉल करा",
+                noteTitle: "महत्त्वाची सूचना (Know before you go)",
+                noteDesc: "कॉस्च्यूम घेताना त्यासोबत मॅचिंग दागिने आणि ॲक्सेसरीज (मुकुट, हार, बाजूबंद, गजरा इ.) बद्दल नक्की विचारा. शाळेच्या ग्रुप ऑर्डरसाठी आगाऊ बुकिंग करणे आवश्यक आहे."
+            },
+            hi: {
+                tagline: "कात्रज - आंबेगाव बु., पुणे",
+                heroBadge: "⭐ 4.8 रेटिंग (325+ संतुष्ट ग्राहक) • महिला उद्यमी",
+                heroTitle: "बच्चों और बड़ों के लिए सभी प्रकार के कॉस्ट्यूम किराए और बिक्री के लिए उपलब्ध!",
+                heroDesc: "स्कूल के वार्षिक कार्यक्रम, फैंसी ड्रेस प्रतियोगिता, पारंपरिक नृत्य, ऐतिहासिक नाटक और त्योहारों के लिए आकर्षक कॉस्ट्यूम और मैचिंग ज्वेलरी की बड़ी वैरायटी।",
+                viewCatalogBtn: "कैटलॉग देखें",
+                whatsappBtn: "WhatsApp पर पूछें",
+                howTitle: "हमसे कॉस्ट्यूम कैसे बुक करें?",
+                step1Title: "1. कॉस्ट्यूम चुनें",
+                step1Desc: "नीचे दिए गए कैटलॉग से अपना पसंदीदा कॉस्ट्यूम और साइज देखें।",
+                step2Title: "2. WhatsApp पर बुक करें",
+                step2Desc: "कार्यक्रम की तारीख और बच्चे की उम्र भेजकर उपलब्धता जांचें।",
+                step3Title: "3. ज्वेलरी के साथ ले जाएं",
+                step3Desc: "हमारी आंबेगाव बु. शॉप से कॉस्ट्यूम और मैचिंग ज्वेलरी प्राप्त करें।",
+                catalogTitle: "हमारी कॉस्ट्यूम वैरायटी",
+                catAll: "सभी",
+                catDance: "नृत्य व पारंपरिक",
+                catFancy: "फैंसी ड्रेस",
+                catHist: "ऐतिहासिक व पौराणिक",
+                catJewel: "ज्वेलरी व एक्सेसरीज",
+                inquireBtn: "किराया व उपलब्धता पूछें",
+                contactTitle: "संपर्क और पता",
+                timing: "समय: प्रतिदिन रात 9:00 बजे तक खुला",
+                callBtn: "कॉल करें",
+                noteTitle: "महत्वपूर्ण सूचना",
+                noteDesc: "कॉस्ट्यूम लेते समय उसके साथ मैचिंग ज्वेलरी और एक्सेसरीज (मुकुट, हार, बाजूबंद, गजरा आदि) के बारे में जरूर पूछें। स्कूल ग्रुप ऑर्डर के लिए एडवांस बुकिंग आवश्यक है।"
+            },
+            en: {
+                tagline: "Katraj - Ambegaon BK, Pune",
+                heroBadge: "⭐ 4.8 Rating (325+ Happy Customers) • Women-Owned",
+                heroTitle: "Costumes on Rent & Sale for Kids and Adults!",
+                heroDesc: "Wide variety of fancy dress, traditional dancewear, historical outfits, and matching jewellery for school annual functions, competitions, and festivals.",
+                viewCatalogBtn: "View Catalog",
+                whatsappBtn: "Ask on WhatsApp",
+                howTitle: "How to Rent a Costume?",
+                step1Title: "1. Choose Costume",
+                step1Desc: "Browse our catalog below to pick your outfit and size.",
+                step2Title: "2. Book on WhatsApp",
+                step2Desc: "Send your event date and age group to check availability.",
+                step3Title: "3. Pick up with Jewellery",
+                step3Desc: "Collect your outfit with matching accessories from our Pune store.",
+                catalogTitle: "Our Costume Variety",
+                catAll: "All",
+                catDance: "Dance & Traditional",
+                catFancy: "Fancy Dress",
+                catHist: "Historical & Mythological",
+                catJewel: "Jewellery & Accessories",
+                inquireBtn: "Inquire Rent & Availability",
+                contactTitle: "Contact & Location",
+                timing: "Hours: Open daily until 9:00 PM",
+                callBtn: "Call Now",
+                noteTitle: "Know Before You Go",
+                noteDesc: "Always ask about matching jewellery and accessories when picking out a costume. Advance booking is recommended for school group orders."
+            }
+        };
+
+        const products = [
+            {
+                id: 1,
+                category: 'dance',
+                icon: 'fa-person-dress',
+                color: 'bg-orange-100 text-orange-600',
+                mr: { name: 'भरतनाट्यम कॉस्च्यूम व दागिने', desc: 'लहान मुलींसाठी आणि मोठ्यांसाठी आकर्षक रंगात उपलब्ध.' },
+                hi: { name: 'भरतनाट्यम कॉस्ट्यूम व ज्वेलरी', desc: 'लड़कियों और बड़ों के लिए आकर्षक रंगों में उपलब्ध।' },
+                en: { name: 'Bharatanatyam Costume & Set', desc: 'Available in vibrant colors for kids and adults with temple jewellery.' }
+            },
+            {
+                id: 2,
+                category: 'dance',
+                icon: 'fa-music',
+                color: 'bg-pink-100 text-pink-600',
+                mr: { name: 'नऊवारी साडी व लावणी पोशाख', desc: 'महाराष्ट्रीयन पारंपरिक लूकसाठी परफेक्ट साड्या व मॅचिंग नथ.' },
+                hi: { name: 'नौवारी साड़ी और लावणी पोशाक', desc: 'मराठी पारंपरिक लुक के लिए परफेक्ट साड़ियाँ और नथ।' },
+                en: { name: 'Nauvari Saree & Lavani Wear', desc: 'Authentic Maharashtrian drapes with matching traditional accessories.' }
+            },
+            {
+                id: 3,
+                category: 'historical',
+                icon: 'fa-crown',
+                color: 'bg-amber-100 text-amber-700',
+                mr: { name: 'छत्रपती शिवाजी महाराज / मावळा पोशाख', desc: 'शिवजयंती व ऐतिहासिक नाटकांसाठी संपूर्ण संच.' },
+                hi: { name: 'छत्रपति शिवाजी महाराज / मावला पोशाक', desc: 'शिवजयंती और ऐतिहासिक नाटकों के लिए पूरा सेट।' },
+                en: { name: 'Chhatrapati Shivaji Maharaj / Mavala', desc: 'Complete royal attire for cultural events and historical plays.' }
+            },
+            {
+                id: 4,
+                category: 'historical',
+                icon: 'fa-feather',
+                color: 'bg-blue-100 text-blue-600',
+                mr: { name: 'श्रीकृष्ण व राधा कॉस्च्यूम', desc: 'दहीहंडी आणि जन्माष्टमीसाठी मोरपीस, बासरी व मुकुटासह.' },
+                hi: { name: 'श्रीकृष्ण व राधा कॉस्ट्यूम', desc: 'जन्माष्टमी के लिए मोरपंख, बांसुरी और मुकुट के साथ।' },
+                en: { name: 'Krishna & Radha Costume', desc: 'Includes flute, crown, peacock feather, and full jewellery set.' }
+            },
+            {
+                id: 5,
+                category: 'fancy',
+                icon: 'fa-hat-wizard',
+                color: 'bg-purple-100 text-purple-600',
+                mr: { name: 'फॅन्सी ड्रेस (प्राणी, पक्षी, फळे)', desc: 'शाळेच्या फॅन्सी ड्रेस स्पर्धेसाठी सर्व वयोगटातील मुलांचे कपडे.' },
+                hi: { name: 'फैंसी ड्रेस (जानवर, पक्षी, फल)', desc: 'स्कूल प्रतियोगिता के लिए सभी उम्र के बच्चों के लिए।' },
+                en: { name: 'Fancy Dress (Animals, Birds, Fruits)', desc: 'Fun and comfortable outfits for school competitions.' }
+            },
+            {
+                id: 6,
+                category: 'jewellery',
+                icon: 'fa-gem',
+                color: 'bg-rose-100 text-rose-600',
+                mr: { name: 'मॅचिंग दागिने व ॲक्सेसरीज', desc: 'कंबरपट्टा, बाजूबंद, मुकुट, हार, गजरा आणि नथ भाड्याने उपलब्ध.' },
+                hi: { name: 'मैचिंग ज्वेलरी और एक्सेसरीज', desc: 'कमरपट्टा, बाजूबंद, मुकुट, हार और नथ किराए पर उपलब्ध।' },
+                en: { name: 'Matching Jewellery & Accessories', desc: 'Temple jewellery, crowns, kamarpatta, and traditional ornaments on rent.' }
+            }
+        ];
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.innerText = translations[lang][key];
+                }
+            });
+
+            // Update toggle button styles
+            ['mr', 'hi', 'en'].forEach(l => {
+                const btn = document.getElementById('btn-' + l);
+                if (l === lang) {
+                    btn.className = 'px-3 py-1 rounded-md text-xs font-semibold bg-pink-600 text-white transition';
+                } else {
+                    btn.className = 'px-3 py-1 rounded-md text-xs font-semibold text-gray-700 hover:bg-gray-200 transition';
+                }
+            });
+
+            renderProducts();
+        }
+
+        function filterItems(category) {
+            currentCategory = category;
+            ['all', 'dance', 'fancy', 'historical', 'jewellery'].forEach(c => {
+                const btn = document.getElementById('cat-' + c);
+                if (btn) {
+                    if (c === category) {
+                        btn.className = 'filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-pink-600 text-white';
+                    } else {
+                        btn.className = 'filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50';
+                    }
+                }
+            });
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            grid.innerHTML = '';
+
+            const filtered = currentCategory === 'all' 
+                ? products 
+                : products.filter(p => p.category === currentCategory);
+
+            filtered.forEach(item => {
+                const text = item[currentLang];
+                const waMsg = encodeURIComponent(`नमस्कार MJ Costume n Drapery, मला "${text.name}" भाड्याने हवे आहे. कृपया भाडे आणि उपलब्धता सांगा.`);
+                
+                const card = `
+                    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                        <div class="${item.color} h-36 flex items-center justify-center text-5xl">
+                            <i class="fas ${item.icon}"></i>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h4 class="font-bold text-gray-900 mb-1">${text.name}</h4>
+                                <p class="text-xs text-gray-600 mb-4">${text.desc}</p>
+                            </div>
+                            <a href="https://wa.me/919881711371?text=${waMsg}" target="_blank" class="w-full text-center bg-green-50 text-green-700 border border-green-200 py-2 rounded-xl text-xs font-semibold hover:bg-green-600 hover:text-white transition flex items-center justify-center gap-2">
+                                <i class="fab fa-whatsapp text-sm"></i> ${translations[currentLang].inquireBtn}
+                            </a>
+                        </div>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        // Initial render
+        renderProducts();
+    </script>
+</body>
+</html>
