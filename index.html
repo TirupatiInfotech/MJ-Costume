@@ -56,7 +56,7 @@
             </p>
             <div class="flex flex-wrap justify-center gap-3">
                 <a href="#catalog" class="bg-white text-pink-700 px-6 py-2.5 rounded-full font-semibold text-sm shadow hover:bg-gray-100 transition" data-i18n="viewCatalogBtn">
-                    कॅटलॉग पहा
+                    कॅटलॉग व दरपत्रक पहा
                 </a>
                 <a href="https://wa.me/919881711371?text=नमस्कार%20MJ%20Costume%20n%20Drapery,%20मला%20कॉस्च्यूम%20भाड्याने%20हवा%20आहे." target="_blank" class="bg-green-500 text-white px-6 py-2.5 rounded-full font-semibold text-sm shadow hover:bg-green-600 transition flex items-center gap-2">
                     <i class="fab fa-whatsapp text-lg"></i> <span data-i18n="whatsappBtn">WhatsApp वर विचारा</span>
@@ -65,8 +65,31 @@
         </div>
     </section>
 
+    <!-- Catalog Section -->
+    <section id="catalog" class="max-w-6xl mx-auto px-4 py-10">
+        <div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-4">
+            <div>
+                <h3 class="text-2xl font-bold text-gray-800" data-i18n="catalogTitle">आमची कॉस्च्यूम व्हरायटी व दरपत्रक</h3>
+                <p class="text-xs text-gray-500 mt-1" data-i18n="rateNote">* येथे दिलेले दर अंदाजित (Per Day Rent) आहेत. साईज व डिझाईननुसार दरात बदल होऊ शकतो.</p>
+            </div>
+            <!-- Category Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2">
+                <button onclick="filterItems('all')" id="cat-all" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-pink-600 text-white" data-i18n="catAll">सर्व (१२)</button>
+                <button onclick="filterItems('dance')" id="cat-dance" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catDance">नृत्य व पारंपरिक</button>
+                <button onclick="filterItems('historical')" id="cat-historical" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catHist">ऐतिहासिक व पौराणिक</button>
+                <button onclick="filterItems('fancy')" id="cat-fancy" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catFancy">फॅन्सी ड्रेस</button>
+                <button onclick="filterItems('jewellery')" id="cat-jewellery" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catJewel">दागिने व ॲक्सेसरीज</button>
+            </div>
+        </div>
+
+        <!-- Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Items injected by JS -->
+        </div>
+    </section>
+
     <!-- How It Works -->
-    <section class="max-w-6xl mx-auto px-4 py-10">
+    <section class="max-w-6xl mx-auto px-4 py-6">
         <h3 class="text-xl font-bold text-center mb-6 text-gray-800" data-i18n="howTitle">आमच्याकडून कॉस्च्यूम कसा मिळवाल?</h3>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="bg-white p-5 rounded-xl shadow-sm border border-pink-100 text-center">
@@ -74,7 +97,7 @@
                     <i class="fas fa-search"></i>
                 </div>
                 <h4 class="font-semibold mb-1" data-i18n="step1Title">१. कॉस्च्यूम निवडा</h4>
-                <p class="text-xs text-gray-600" data-i18n="step1Desc">खालील कॅटलॉगमधून तुमचा आवडता कॉस्च्यूम आणि साईज पहा.</p>
+                <p class="text-xs text-gray-600" data-i18n="step1Desc">वरील कॅटलॉगमधून तुमचा आवडता कॉस्च्यूम आणि अंदाजित भाडे पहा.</p>
             </div>
             <div class="bg-white p-5 rounded-xl shadow-sm border border-pink-100 text-center">
                 <div class="w-12 h-12 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
@@ -93,28 +116,8 @@
         </div>
     </section>
 
-    <!-- Catalog Section -->
-    <section id="catalog" class="max-w-6xl mx-auto px-4 py-8">
-        <div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-4">
-            <h3 class="text-2xl font-bold text-gray-800" data-i18n="catalogTitle">आमची कॉस्च्यूम व्हरायटी</h3>
-            <!-- Category Filter Buttons -->
-            <div class="flex flex-wrap justify-center gap-2">
-                <button onclick="filterItems('all')" id="cat-all" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-pink-600 text-white" data-i18n="catAll">सर्व</button>
-                <button onclick="filterItems('dance')" id="cat-dance" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catDance">नृत्य व पारंपरिक</button>
-                <button onclick="filterItems('fancy')" id="cat-fancy" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catFancy">फॅन्सी ड्रेस</button>
-                <button onclick="filterItems('historical')" id="cat-historical" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catHist">ऐतिहासिक व पौराणिक</button>
-                <button onclick="filterItems('jewellery')" id="cat-jewellery" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-gray-700 border hover:bg-pink-50" data-i18n="catJewel">दागिने व ॲक्सेसरीज</button>
-            </div>
-        </div>
-
-        <!-- Grid -->
-        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Items will be injected by JS -->
-        </div>
-    </section>
-
     <!-- Contact & Location Section -->
-    <section class="bg-white border-t mt-12 py-10 px-4">
+    <section class="bg-white border-t mt-10 py-10 px-4">
         <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div>
                 <h3 class="text-2xl font-bold text-gray-900 mb-4" data-i18n="contactTitle">संपर्क आणि पत्ता</h3>
@@ -170,22 +173,25 @@
                 heroBadge: "⭐ ४.८ रेटिंग (३२५+ समाधानी ग्राहक) • महिला उद्योजिका",
                 heroTitle: "लहान मुलांचे व मोठ्यांचे सर्व प्रकारचे कॉस्च्यूम भाड्याने व विक्रीसाठी उपलब्ध!",
                 heroDesc: "शाळेचे वार्षिक स्नेहसंमेलन, फॅन्सी ड्रेस स्पर्धा, पारंपरिक नृत्य, ऐतिहासिक नाटके आणि सणांसाठी आकर्षक कॉस्च्यूम व मॅचिंग दागिन्यांची मोठी व्हरायटी.",
-                viewCatalogBtn: "कॅटलॉग पहा",
+                viewCatalogBtn: "कॅटलॉग व दरपत्रक पहा",
                 whatsappBtn: "WhatsApp वर विचारा",
                 howTitle: "आमच्याकडून कॉस्च्यूम कसा मिळवाल?",
                 step1Title: "१. कॉस्च्यूम निवडा",
-                step1Desc: "खालील कॅटलॉगमधून तुमचा आवडता कॉस्च्यूम आणि साईज पहा.",
+                step1Desc: "वरील कॅटलॉगमधून तुमचा आवडता कॉस्च्यूम आणि अंदाजित भाडे पहा.",
                 step2Title: "२. WhatsApp वर बुक करा",
                 step2Desc: "कार्यक्रमाची तारीख आणि मुलाचे वय पाठवून उपलब्धता तपासा.",
                 step3Title: "३. दागिन्यांसह घेऊन जा",
                 step3Desc: "आमच्या आंबेगाव बु. दुकानातून कॉस्च्यूम आणि मॅचिंग दागिने घेऊन जा.",
-                catalogTitle: "आमची कॉस्च्यूम व्हरायटी",
-                catAll: "सर्व",
+                catalogTitle: "आमची कॉस्च्यूम व्हरायटी व दरपत्रक",
+                rateNote: "* येथे दिलेले दर अंदाजित (Per Day Rent) आहेत. साईज व डिझाईननुसार दरात बदल होऊ शकतो.",
+                catAll: "सर्व (१२)",
                 catDance: "नृत्य व पारंपरिक",
                 catFancy: "फॅन्सी ड्रेस",
                 catHist: "ऐतिहासिक व पौराणिक",
                 catJewel: "दागिने व ॲक्सेसरीज",
-                inquireBtn: "भाडे व उपलब्धता विचारा",
+                perDay: "/ दिवस",
+                deposit: "डिपॉझिट:",
+                inquireBtn: "WhatsApp वर बुक करा",
                 contactTitle: "संपर्क आणि पत्ता",
                 timing: "वेळ: दररोज रात्री ९:०० वाजेपर्यंत सुरू",
                 callBtn: "कॉल करा",
@@ -197,22 +203,25 @@
                 heroBadge: "⭐ 4.8 रेटिंग (325+ संतुष्ट ग्राहक) • महिला उद्यमी",
                 heroTitle: "बच्चों और बड़ों के लिए सभी प्रकार के कॉस्ट्यूम किराए और बिक्री के लिए उपलब्ध!",
                 heroDesc: "स्कूल के वार्षिक कार्यक्रम, फैंसी ड्रेस प्रतियोगिता, पारंपरिक नृत्य, ऐतिहासिक नाटक और त्योहारों के लिए आकर्षक कॉस्ट्यूम और मैचिंग ज्वेलरी की बड़ी वैरायटी।",
-                viewCatalogBtn: "कैटलॉग देखें",
+                viewCatalogBtn: "कैटलॉग व रेट देखें",
                 whatsappBtn: "WhatsApp पर पूछें",
                 howTitle: "हमसे कॉस्ट्यूम कैसे बुक करें?",
                 step1Title: "1. कॉस्ट्यूम चुनें",
-                step1Desc: "नीचे दिए गए कैटलॉग से अपना पसंदीदा कॉस्ट्यूम और साइज देखें।",
+                step1Desc: "ऊपर दिए गए कैटलॉग से अपना पसंदीदा कॉस्ट्यूम और अनुमानित किराया देखें।",
                 step2Title: "2. WhatsApp पर बुक करें",
                 step2Desc: "कार्यक्रम की तारीख और बच्चे की उम्र भेजकर उपलब्धता जांचें।",
                 step3Title: "3. ज्वेलरी के साथ ले जाएं",
                 step3Desc: "हमारी आंबेगाव बु. शॉप से कॉस्ट्यूम और मैचिंग ज्वेलरी प्राप्त करें।",
-                catalogTitle: "हमारी कॉस्ट्यूम वैरायटी",
-                catAll: "सभी",
+                catalogTitle: "हमारी कॉस्ट्यूम वैरायटी व रेट कार्ड",
+                rateNote: "* दिए गए किराए अनुमानित (Per Day Rent) हैं। साइज और डिजाइन के अनुसार बदल सकते हैं।",
+                catAll: "सभी (12)",
                 catDance: "नृत्य व पारंपरिक",
                 catFancy: "फैंसी ड्रेस",
                 catHist: "ऐतिहासिक व पौराणिक",
                 catJewel: "ज्वेलरी व एक्सेसरीज",
-                inquireBtn: "किराया व उपलब्धता पूछें",
+                perDay: "/ दिन",
+                deposit: "डिपॉजिट:",
+                inquireBtn: "WhatsApp पर बुक करें",
                 contactTitle: "संपर्क और पता",
                 timing: "समय: प्रतिदिन रात 9:00 बजे तक खुला",
                 callBtn: "कॉल करें",
@@ -224,22 +233,25 @@
                 heroBadge: "⭐ 4.8 Rating (325+ Happy Customers) • Women-Owned",
                 heroTitle: "Costumes on Rent & Sale for Kids and Adults!",
                 heroDesc: "Wide variety of fancy dress, traditional dancewear, historical outfits, and matching jewellery for school annual functions, competitions, and festivals.",
-                viewCatalogBtn: "View Catalog",
+                viewCatalogBtn: "View Catalog & Rates",
                 whatsappBtn: "Ask on WhatsApp",
                 howTitle: "How to Rent a Costume?",
                 step1Title: "1. Choose Costume",
-                step1Desc: "Browse our catalog below to pick your outfit and size.",
+                step1Desc: "Browse our catalog above to pick your outfit and check estimated rent.",
                 step2Title: "2. Book on WhatsApp",
                 step2Desc: "Send your event date and age group to check availability.",
                 step3Title: "3. Pick up with Jewellery",
                 step3Desc: "Collect your outfit with matching accessories from our Pune store.",
-                catalogTitle: "Our Costume Variety",
-                catAll: "All",
+                catalogTitle: "Our Costume Variety & Rates",
+                rateNote: "* Rates shown are estimated per-day rental prices and may vary by size and design.",
+                catAll: "All (12)",
                 catDance: "Dance & Traditional",
                 catFancy: "Fancy Dress",
                 catHist: "Historical & Mythological",
                 catJewel: "Jewellery & Accessories",
-                inquireBtn: "Inquire Rent & Availability",
+                perDay: "/ day",
+                deposit: "Deposit:",
+                inquireBtn: "Book on WhatsApp",
                 contactTitle: "Contact & Location",
                 timing: "Hours: Open daily until 9:00 PM",
                 callBtn: "Call Now",
@@ -254,54 +266,132 @@
                 category: 'dance',
                 icon: 'fa-person-dress',
                 color: 'bg-orange-100 text-orange-600',
-                mr: { name: 'भरतनाट्यम कॉस्च्यूम व दागिने', desc: 'लहान मुलींसाठी आणि मोठ्यांसाठी आकर्षक रंगात उपलब्ध.' },
-                hi: { name: 'भरतनाट्यम कॉस्ट्यूम व ज्वेलरी', desc: 'लड़कियों और बड़ों के लिए आकर्षक रंगों में उपलब्ध।' },
-                en: { name: 'Bharatanatyam Costume & Set', desc: 'Available in vibrant colors for kids and adults with temple jewellery.' }
+                rent: '₹350',
+                deposit: '₹500',
+                mr: { name: 'भरतनाट्यम कॉस्च्यूम (मुलींसाठी)', desc: 'पारंपरिक सिल्क पॅटर्न, सर्व साईज उपलब्ध.' },
+                hi: { name: 'भरतनाट्यम कॉस्ट्यूम (लड़कियों के लिए)', desc: 'पारंपरिक सिल्क पैटर्न, सभी साइज उपलब्ध।' },
+                en: { name: 'Bharatanatyam Costume (Kids)', desc: 'Traditional silk pattern, available in all sizes.' }
             },
             {
                 id: 2,
                 category: 'dance',
                 icon: 'fa-music',
                 color: 'bg-pink-100 text-pink-600',
-                mr: { name: 'नऊवारी साडी व लावणी पोशाख', desc: 'महाराष्ट्रीयन पारंपरिक लूकसाठी परफेक्ट साड्या व मॅचिंग नथ.' },
-                hi: { name: 'नौवारी साड़ी और लावणी पोशाक', desc: 'मराठी पारंपरिक लुक के लिए परफेक्ट साड़ियाँ और नथ।' },
-                en: { name: 'Nauvari Saree & Lavani Wear', desc: 'Authentic Maharashtrian drapes with matching traditional accessories.' }
+                rent: '₹400',
+                deposit: '₹500',
+                mr: { name: 'नऊवारी साडी व लावणी पोशाख', desc: 'रेडीमेड काष्टा साडी, आकर्षक रंग आणि मॅचिंग नथ.' },
+                hi: { name: 'नौवारी साड़ी और लावणी पोशाक', desc: 'रेडीमेड काष्टा साड़ी, आकर्षक रंग और नथ।' },
+                en: { name: 'Nauvari Saree & Lavani Wear', desc: 'Ready-to-wear Maharashtrian drape with vibrant borders.' }
             },
             {
                 id: 3,
-                category: 'historical',
-                icon: 'fa-crown',
-                color: 'bg-amber-100 text-amber-700',
-                mr: { name: 'छत्रपती शिवाजी महाराज / मावळा पोशाख', desc: 'शिवजयंती व ऐतिहासिक नाटकांसाठी संपूर्ण संच.' },
-                hi: { name: 'छत्रपति शिवाजी महाराज / मावला पोशाक', desc: 'शिवजयंती और ऐतिहासिक नाटकों के लिए पूरा सेट।' },
-                en: { name: 'Chhatrapati Shivaji Maharaj / Mavala', desc: 'Complete royal attire for cultural events and historical plays.' }
+                category: 'dance',
+                icon: 'fa-fan',
+                color: 'bg-fuchsia-100 text-fuchsia-600',
+                rent: '₹450',
+                deposit: '₹600',
+                mr: { name: 'कथक अनारकली सूट व घुंगरू', desc: 'मोठ्या घेराचा अनारकली, ओढणी आणि घुंगरू सेट.' },
+                hi: { name: 'कथक अनारकली सूट व घुंघरू', desc: 'बड़े घेर वाला अनारकली, दुपट्टा और घुंघरू सेट।' },
+                en: { name: 'Kathak Anarkali & Ghungroo', desc: 'Flared Anarkali dress with dupatta and ghungroo set.' }
             },
             {
                 id: 4,
-                category: 'historical',
-                icon: 'fa-feather',
-                color: 'bg-blue-100 text-blue-600',
-                mr: { name: 'श्रीकृष्ण व राधा कॉस्च्यूम', desc: 'दहीहंडी आणि जन्माष्टमीसाठी मोरपीस, बासरी व मुकुटासह.' },
-                hi: { name: 'श्रीकृष्ण व राधा कॉस्ट्यूम', desc: 'जन्माष्टमी के लिए मोरपंख, बांसुरी और मुकुट के साथ।' },
-                en: { name: 'Krishna & Radha Costume', desc: 'Includes flute, crown, peacock feather, and full jewellery set.' }
+                category: 'dance',
+                icon: 'fa-drum',
+                color: 'bg-teal-100 text-teal-600',
+                rent: '₹300',
+                deposit: '₹400',
+                mr: { name: 'भांगडा / गरबा चनिया चोली', desc: 'सण आणि ग्रुप डान्ससाठी रंगीबेरंगी पोशाख.' },
+                hi: { name: 'भांगड़ा / गरबा चनिया चोली', desc: 'त्योहार और ग्रुप डांस के लिए रंगीन पोशाक।' },
+                en: { name: 'Bhangra / Garba Chaniya Choli', desc: 'Colorful outfits ideal for festivals and group performances.' }
             },
             {
                 id: 5,
-                category: 'fancy',
-                icon: 'fa-hat-wizard',
-                color: 'bg-purple-100 text-purple-600',
-                mr: { name: 'फॅन्सी ड्रेस (प्राणी, पक्षी, फळे)', desc: 'शाळेच्या फॅन्सी ड्रेस स्पर्धेसाठी सर्व वयोगटातील मुलांचे कपडे.' },
-                hi: { name: 'फैंसी ड्रेस (जानवर, पक्षी, फल)', desc: 'स्कूल प्रतियोगिता के लिए सभी उम्र के बच्चों के लिए।' },
-                en: { name: 'Fancy Dress (Animals, Birds, Fruits)', desc: 'Fun and comfortable outfits for school competitions.' }
+                category: 'historical',
+                icon: 'fa-crown',
+                color: 'bg-amber-100 text-amber-700',
+                rent: '₹450',
+                deposit: '₹700',
+                mr: { name: 'छत्रपती शिवाजी महाराज पोशाख', desc: 'जिरेटोप, तलवार, कवड्यांची माळ आणि अंगरख्यासह.' },
+                hi: { name: 'छत्रपति शिवाजी महाराज पोशाक', desc: 'जिरेटोप, तलवार, मोती माला और अंगरखा सहित।' },
+                en: { name: 'Chhatrapati Shivaji Maharaj Set', desc: 'Includes headgear, sword, mala, and royal angarkha.' }
             },
             {
                 id: 6,
+                category: 'historical',
+                icon: 'fa-shield-halved',
+                color: 'bg-red-100 text-red-600',
+                rent: '₹350',
+                deposit: '₹500',
+                mr: { name: 'मराठा मावळा / पेशवाई पोशाख', desc: 'फेटा, धोतर, कुर्ता आणि शेला (ग्रुप ऑर्डर उपलब्ध).' },
+                hi: { name: 'मराठा मावला / पेशवाई पोशाक', desc: 'फेटा, धोती, कुर्ता और शेला (ग्रुप ऑर्डर उपलब्ध)।' },
+                en: { name: 'Maratha Mavala / Peshwai Attire', desc: 'Turban, dhoti, kurta, and shela. Group orders accepted.' }
+            },
+            {
+                id: 7,
+                category: 'historical',
+                icon: 'fa-feather',
+                color: 'bg-blue-100 text-blue-600',
+                rent: '₹300',
+                deposit: '₹500',
+                mr: { name: 'श्रीकृष्ण कॉस्च्यूम (संपूर्ण संच)', desc: 'मोरपीस, मुकुट, बासरी, धोतर आणि दागिन्यांसह.' },
+                hi: { name: 'श्रीकृष्ण कॉस्ट्यूम (पूरा सेट)', desc: 'मोरपंख, मुकुट, बांसुरी, धोती और ज्वेलरी सहित।' },
+                en: { name: 'Lord Krishna Costume (Full Set)', desc: 'Includes peacock feather, crown, flute, dhoti & jewellery.' }
+            },
+            {
+                id: 8,
+                category: 'historical',
+                icon: 'fa-spa',
+                color: 'bg-yellow-100 text-yellow-700',
+                rent: '₹350',
+                deposit: '₹500',
+                mr: { name: 'राधा राणी लेहेंगा कॉस्च्यूम', desc: 'जन्माष्टमी व नृत्यासाठी आकर्षक लेहेंगा व ओढणी.' },
+                hi: { name: 'राधा रानी लहंगा कॉस्ट्यूम', desc: 'जन्माष्टमी और नृत्य के लिए आकर्षक लहंगा व दुपट्टा।' },
+                en: { name: 'Radha Rani Lehenga Set', desc: 'Festive lehenga-choli with dupatta and matching ornaments.' }
+            },
+            {
+                id: 9,
+                category: 'fancy',
+                icon: 'fa-paw',
+                color: 'bg-emerald-100 text-emerald-600',
+                rent: '₹250',
+                deposit: '₹300',
+                mr: { name: 'प्राणी व पक्षी फॅन्सी ड्रेस', desc: 'सिंह, वाघ, ससा, मोर आणि पोपट कॉस्च्यूम (३-१० वर्षे).' },
+                hi: { name: 'जानवर व पक्षी फैंसी ड्रेस', desc: 'शेर, बाघ, खरगोश, मोर और तोता कॉस्ट्यूम (3-10 वर्ष)।' },
+                en: { name: 'Animal & Bird Fancy Dress', desc: 'Lion, tiger, rabbit, peacock, and parrot outfits (Ages 3-10).' }
+            },
+            {
+                id: 10,
+                category: 'fancy',
+                icon: 'fa-user-doctor',
+                color: 'bg-sky-100 text-sky-600',
+                rent: '₹250',
+                deposit: '₹300',
+                mr: { name: 'प्रोफेशन कॉस्च्यूम (डॉक्टर/पोलीस)', desc: 'डॉक्टर, पोलीस, सैनिक, वकील आणि पायलट युनिफॉर्म.' },
+                hi: { name: 'प्रोफेशन कॉस्ट्यूम (डॉक्टर/पुलिस)', desc: 'डॉक्टर, पुलिस, सैनिक, वकील और पायलट यूनिफॉर्म।' },
+                en: { name: 'Professionals (Doctor / Police)', desc: 'Doctor, police, soldier, lawyer, and pilot uniforms.' }
+            },
+            {
+                id: 11,
                 category: 'jewellery',
                 icon: 'fa-gem',
                 color: 'bg-rose-100 text-rose-600',
-                mr: { name: 'मॅचिंग दागिने व ॲक्सेसरीज', desc: 'कंबरपट्टा, बाजूबंद, मुकुट, हार, गजरा आणि नथ भाड्याने उपलब्ध.' },
-                hi: { name: 'मैचिंग ज्वेलरी और एक्सेसरीज', desc: 'कमरपट्टा, बाजूबंद, मुकुट, हार और नथ किराए पर उपलब्ध।' },
-                en: { name: 'Matching Jewellery & Accessories', desc: 'Temple jewellery, crowns, kamarpatta, and traditional ornaments on rent.' }
+                rent: '₹150',
+                deposit: '₹300',
+                mr: { name: 'टेम्पल ज्वेलरी व नृत्य दागिने सेट', desc: 'कंबरपट्टा, बाजूबंद, मुकुट, हार, झुमके आणि गजरा.' },
+                hi: { name: 'टेम्पल ज्वेलरी व नृत्य गहने सेट', desc: 'कमरपट्टा, बाजूबंद, मुकुट, हार, झुमके और गजरा।' },
+                en: { name: 'Temple Jewellery Full Set', desc: 'Kamarpatta, bajubandh, crown, necklace, earrings & gajra.' }
+            },
+            {
+                id: 12,
+                category: 'jewellery',
+                icon: 'fa-wand-magic-sparkles',
+                color: 'bg-purple-100 text-purple-600',
+                rent: '₹100',
+                deposit: '₹200',
+                mr: { name: 'मॅचिंग ॲक्सेसरीज (फेटा/तलवार/नथ)', desc: 'कोणत्याही पोशाखाला साजेसे मॅचिंग साहित्य भाड्याने.' },
+                hi: { name: 'मैचिंग एक्सेसरीज (फेटा/तलवार/नथ)', desc: 'किसी भी पोशाक के लिए मैचिंग सामान किराए पर।' },
+                en: { name: 'Props & Accessories (Sword/Nath)', desc: 'Swords, turbans, crowns, flutes, and traditional nath.' }
             }
         ];
 
@@ -314,7 +404,6 @@
                 }
             });
 
-            // Update toggle button styles
             ['mr', 'hi', 'en'].forEach(l => {
                 const btn = document.getElementById('btn-' + l);
                 if (l === lang) {
@@ -352,21 +441,31 @@
 
             filtered.forEach(item => {
                 const text = item[currentLang];
-                const waMsg = encodeURIComponent(`नमस्कार MJ Costume n Drapery, मला "${text.name}" भाड्याने हवे आहे. कृपया भाडे आणि उपलब्धता सांगा.`);
+                const t = translations[currentLang];
+                const waMsg = encodeURIComponent(`नमस्कार MJ Costume n Drapery, मला "${text.name}" (अंदाजित भाडे ${item.rent}/दिवस) भाड्याने हवे आहे. कृपया उपलब्धता आणि फायनल भाडे सांगा.`);
                 
                 const card = `
                     <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition flex flex-col">
-                        <div class="${item.color} h-36 flex items-center justify-center text-5xl">
+                        <div class="${item.color} h-32 flex items-center justify-center text-4xl relative">
                             <i class="fas ${item.icon}"></i>
+                            <span class="absolute top-3 right-3 bg-white/95 text-gray-900 px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                                ${item.rent} <span class="text-[10px] font-normal text-gray-500">${t.perDay}</span>
+                            </span>
                         </div>
-                        <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div class="p-4 flex-1 flex flex-col justify-between">
                             <div>
-                                <h4 class="font-bold text-gray-900 mb-1">${text.name}</h4>
-                                <p class="text-xs text-gray-600 mb-4">${text.desc}</p>
+                                <h4 class="font-bold text-gray-900 text-sm mb-1">${text.name}</h4>
+                                <p class="text-xs text-gray-600 mb-3">${text.desc}</p>
                             </div>
-                            <a href="https://wa.me/919881711371?text=${waMsg}" target="_blank" class="w-full text-center bg-green-50 text-green-700 border border-green-200 py-2 rounded-xl text-xs font-semibold hover:bg-green-600 hover:text-white transition flex items-center justify-center gap-2">
-                                <i class="fab fa-whatsapp text-sm"></i> ${translations[currentLang].inquireBtn}
-                            </a>
+                            <div>
+                                <div class="flex justify-between items-center text-[11px] text-gray-500 bg-gray-50 px-2.5 py-1.5 rounded-lg mb-3">
+                                    <span>${t.deposit} <strong class="text-gray-700">${item.deposit}</strong></span>
+                                    <span class="text-pink-600 font-semibold">${item.rent}${t.perDay}</span>
+                                </div>
+                                <a href="https://wa.me/919881711371?text=${waMsg}" target="_blank" class="w-full text-center bg-green-50 text-green-700 border border-green-200 py-2 rounded-xl text-xs font-semibold hover:bg-green-600 hover:text-white transition flex items-center justify-center gap-2">
+                                    <i class="fab fa-whatsapp text-sm"></i> ${t.inquireBtn}
+                                </a>
+                            </div>
                         </div>
                     </div>
                 `;
@@ -374,7 +473,6 @@
             });
         }
 
-        // Initial render
         renderProducts();
     </script>
 </body>
